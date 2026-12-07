@@ -67,10 +67,11 @@ They maintain different quantities of three essential medicines.
 ### Sample Inventory Data
 
 | Medicine | Facility A | Facility B | Facility C |
-|:---|---:|---:|---:|
+|:---------|-----------:|-----------:|-----------:|
 | Medicine X | 5 units | 100 units | 20 units |
 | Medicine Y | 80 units | 10 units | 15 units |
 | Medicine Z | 20 units | 15 units | 120 units |
+
 
 ### AI-Based Analysis
 
