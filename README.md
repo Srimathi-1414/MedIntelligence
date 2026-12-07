@@ -1,11 +1,14 @@
-# MedIntelligence
-## AI-Powered Medicine Supply Intelligence and Shortage Prevention Platform
 
-### Hackathon Project | PromptWars x Technical Community University
+# MedIntelligence
+### AI-Powered Medicine Supply Intelligence and Shortage Prevention Platform
+
+**Hackathon Project | PromptWars x Technical Community University**
+
+---
 
 ## 1. About the Project
 
-MedIntelligence is a proposed AI-powered platform designed to help healthcare facilities manage essential medicine supplies more effectively.
+MedIntelligence is an AI-powered platform proposed to help healthcare facilities manage essential medicine supplies more effectively.
 
 Medicine shortages are not always caused by a lack of available stock. Sometimes, one healthcare facility faces a shortage while another nearby facility has unused inventory that could be better utilised.
 
@@ -35,23 +38,23 @@ Instead of waiting for medicines to run out, the platform focuses on early ident
 
 ## 4. Key Features
 
-### 1. Predictive Stockout Intelligence
+### 4.1 Predictive Stockout Intelligence
 
 Analyses current inventory and historical consumption patterns to estimate when essential medicines may run out.
 
-### 2. Medicine Expiry Intelligence
+### 4.2 Medicine Expiry Intelligence
 
 Identifies medicines approaching their expiry dates and highlights opportunities to minimise avoidable wastage.
 
-### 3. Smart Resource Redistribution
+### 4.3 Smart Resource Redistribution
 
 Identifies facilities with surplus inventory and facilities facing potential shortages. Recommends possible stock transfers while considering expiry dates and transportation constraints.
 
-### 4. Intelligent Procurement Planning
+### 4.4 Intelligent Procurement Planning
 
 Generates procurement recommendations based on available stock, expected demand, consumption trends and replenishment lead times.
 
-### 5. AI Decision Intelligence
+### 4.5 AI Decision Intelligence
 
 Provides understandable explanations of identified risks and suggests possible actions to help healthcare personnel make informed decisions.
 
@@ -61,14 +64,17 @@ Consider three healthcare facilities: A, B and C.
 
 They maintain different quantities of three essential medicines.
 
-Medicine| Facility A| Facility B| Facility C
-Medicine X| 5 units| 100 units| 20 units
-Medicine Y| 80 units| 10 units| 15 units
-Medicine Z| 20 units| 15 units| 120 units
+### Sample Inventory Data
 
-The system analyses their inventory and consumption patterns.
+| Medicine | Facility A | Facility B | Facility C |
+|:---|---:|---:|---:|
+| Medicine X | 5 units | 100 units | 20 units |
+| Medicine Y | 80 units | 10 units | 15 units |
+| Medicine Z | 20 units | 15 units | 120 units |
 
-### For example:
+### AI-Based Analysis
+
+The system analyses their inventory and consumption patterns and identifies the following possibilities:
 
 - Facility A may run out of Medicine X within four days.
 - Facility B has sufficient Medicine X stock.
@@ -82,11 +88,11 @@ This example demonstrates how better inventory visibility and early predictions 
 
 The project is planned to use:
 
-- Python – Core programming and data processing.
-- Google Antigravity – AI-assisted development environment.
-- Git and GitHub – Version control and project management.
-- AI-based analysis – Predictive insights and decision support.
-- Simulated datasets – Demonstrating inventory and supply-chain scenarios.
+- **Python** – Core programming and data processing.
+- **Google Antigravity** – AI-assisted development environment.
+- **Git and GitHub** – Version control and project management.
+- **AI-based analysis** – Predictive insights and decision support.
+- **Simulated datasets** – Demonstrating inventory and supply-chain scenarios.
 
 Additional libraries and frameworks will be selected during development based on project requirements.
 
@@ -114,6 +120,10 @@ The repository will be updated as the core features are developed, tested and in
 
 ## 10. Project Vision
 
-The goal of MedIntelligence is simple: make essential medicine availability more predictable through better information, timely insights and smarter resource utilisation.
+The goal of MedIntelligence is to make essential medicine availability more predictable through better information, timely insights and smarter resource utilisation.
 
-Prevent shortages before they happen. Make every available resource count.
+**Prevent shortages before they happen. Make every available resource count.**
+
+---
+
+**Project Repository:** [MedIntelligence](https://github.com/Srimathi-1414/MedIntelligence)
