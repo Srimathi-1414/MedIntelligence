@@ -1,9 +1,9 @@
-#MedIntelligence
+# MedIntelligence
 ##AI-Powered Medicine Supply Intelligence and Shortage Prevention Platform
 
 ##Hackathon Project | PromptWars x Technical Community University
 
-##1. About the Project
+## 1. About the Project
 
 MedIntelligence is a proposed AI-powered platform designed to help healthcare facilities manage essential medicine supplies more effectively.
 
@@ -13,7 +13,7 @@ MedIntelligence aims to address this problem by analysing inventory levels, medi
 
 The project will demonstrate its working through simulated healthcare inventory and supply-chain data.
 
-##2. Problem Statement
+## 2. Problem Statement
 
 Healthcare facilities face several challenges in managing essential medicines:
 
@@ -25,7 +25,7 @@ Healthcare facilities face several challenges in managing essential medicines:
 
 The main challenge is to identify these problems early and make better use of the resources that are already available.
 
-##3. Proposed Solution
+## 3. Proposed Solution
 
 MedIntelligence aims to bring medicine inventory information from multiple healthcare facilities into one platform.
 
