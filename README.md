@@ -1,7 +1,7 @@
 # MedIntelligence
 ## AI-Powered Medicine Supply Intelligence and Shortage Prevention Platform
 
-## Hackathon Project | PromptWars x Technical Community University
+### Hackathon Project | PromptWars x Technical Community University
 
 ## 1. About the Project
 
