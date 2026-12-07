@@ -1,7 +1,7 @@
 # MedIntelligence
-##AI-Powered Medicine Supply Intelligence and Shortage Prevention Platform
+## AI-Powered Medicine Supply Intelligence and Shortage Prevention Platform
 
-##Hackathon Project | PromptWars x Technical Community University
+## Hackathon Project | PromptWars x Technical Community University
 
 ## 1. About the Project
 
@@ -33,29 +33,29 @@ By analysing available stock, consumption trends, expiry dates and expected dema
 
 Instead of waiting for medicines to run out, the platform focuses on early identification and informed decision-making.
 
-##4. Key Features
+## 4. Key Features
 
-###1. Predictive Stockout Intelligence
+### 1. Predictive Stockout Intelligence
 
 Analyses current inventory and historical consumption patterns to estimate when essential medicines may run out.
 
-###2. Medicine Expiry Intelligence
+### 2. Medicine Expiry Intelligence
 
 Identifies medicines approaching their expiry dates and highlights opportunities to minimise avoidable wastage.
 
-###3. Smart Resource Redistribution
+### 3. Smart Resource Redistribution
 
 Identifies facilities with surplus inventory and facilities facing potential shortages. Recommends possible stock transfers while considering expiry dates and transportation constraints.
 
-###4. Intelligent Procurement Planning
+### 4. Intelligent Procurement Planning
 
 Generates procurement recommendations based on available stock, expected demand, consumption trends and replenishment lead times.
 
-###5. AI Decision Intelligence
+### 5. AI Decision Intelligence
 
 Provides understandable explanations of identified risks and suggests possible actions to help healthcare personnel make informed decisions.
 
-##5. Example Scenario
+## 5. Example Scenario
 
 Consider three healthcare facilities: A, B and C.
 
@@ -68,7 +68,7 @@ Medicine Z| 20 units| 15 units| 120 units
 
 The system analyses their inventory and consumption patterns.
 
-###For example:
+### For example:
 
 - Facility A may run out of Medicine X within four days.
 - Facility B has sufficient Medicine X stock.
@@ -78,7 +78,7 @@ Based on these findings, MedIntelligence can recommend a possible redistribution
 
 This example demonstrates how better inventory visibility and early predictions can support more efficient resource utilisation.
 
-##6. Technology and Tools
+## 6. Technology and Tools
 
 The project is planned to use:
 
@@ -90,7 +90,7 @@ The project is planned to use:
 
 Additional libraries and frameworks will be selected during development based on project requirements.
 
-##7. Project Objectives
+## 7. Project Objectives
 
 - Identify potential medicine shortages before stock runs out.
 - Reduce avoidable medicine wastage due to expiry.
@@ -98,7 +98,7 @@ Additional libraries and frameworks will be selected during development based on
 - Recommend better utilisation of available resources.
 - Support informed procurement and redistribution decisions.
 
-##8. Scope and Limitations
+## 8. Scope and Limitations
 
 This hackathon prototype will use simulated inventory records, consumption patterns and supply-chain information.
 
@@ -106,13 +106,13 @@ It is intended to demonstrate the proposed intelligence and decision-making work
 
 All recommendations are intended for demonstration and would require verification by authorised healthcare personnel before any real-world implementation.
 
-##9. Current Development Status
+## 9. Current Development Status
 
 The project is currently in its initial development stage.
 
 The repository will be updated as the core features are developed, tested and integrated.
 
-##10. Project Vision
+## 10. Project Vision
 
 The goal of MedIntelligence is simple: make essential medicine availability more predictable through better information, timely insights and smarter resource utilisation.
 
