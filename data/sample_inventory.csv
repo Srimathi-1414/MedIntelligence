@@ -1,0 +1,10 @@
+facility,medicine,current_stock,daily_consumption,incoming_stock,expiry_date,lead_time_days
+Facility A,Medicine X,5,2,0,2027-06-30,5
+Facility B,Medicine X,100,3,20,2027-09-30,5
+Facility C,Medicine X,20,2,0,2027-08-15,4
+Facility A,Medicine Y,80,4,10,2027-07-30,6
+Facility B,Medicine Y,10,2,0,2027-05-15,5
+Facility C,Medicine Y,15,1,0,2027-08-30,4
+Facility A,Medicine Z,20,1,0,2027-09-30,5
+Facility B,Medicine Z,15,1,0,2027-07-15,4
+Facility C,Medicine Z,120,3,20,2027-10-30,6
