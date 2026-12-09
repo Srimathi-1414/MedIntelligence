@@ -1,6 +1,8 @@
 import streamlit as st
 import pandas as pd
 
+from modules.stockout_prediction import calculate_stockout_risk
+
 st.set_page_config(
     page_title="MedIntelligence",
     page_icon="M",
@@ -18,32 +20,11 @@ st.write(
 # Load inventory data
 df = pd.read_csv("data/sample_inventory.csv")
 
-# Convert numerical columns
-numeric_columns = [
-    "current_stock",
-    "daily_consumption",
-    "incoming_stock",
-    "lead_time_days"
-]
-
-for column in numeric_columns:
-    df[column] = pd.to_numeric(df[column])
-
-# Calculate stock coverage
-df["days_of_stock"] = (
-    df["current_stock"] / df["daily_consumption"]
-).round(1)
-
-# Preliminary replenishment screening
-df["inventory_status"] = df.apply(
-    lambda row: "Replenishment Attention"
-    if row["days_of_stock"] <= row["lead_time_days"]
-    else "Sufficient for Lead Time",
-    axis=1
-)
+# Run stockout risk analysis using our separate module
+df = calculate_stockout_risk(df)
 
 # Dashboard metrics
-st.info("Inventory data loaded successfully.")
+st.info("Inventory data loaded and stockout analysis completed.")
 
 col1, col2, col3 = st.columns(3)
 
@@ -81,4 +62,3 @@ st.caption(
     "All records are simulated. Inventory status is "
     "a preliminary screening indicator for demonstration."
 )
-
