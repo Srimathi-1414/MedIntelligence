@@ -1,6 +1,5 @@
-
-# MedIntelligence
-### AI-Powered Medicine Supply Intelligence and Shortage Prevention Platform
+﻿# MedIntelligence
+### Medicine Supply Intelligence and Shortage Prevention Platform
 
 **Hackathon Project | PromptWars x Technical Community University**
 
@@ -8,63 +7,54 @@
 
 ## 1. About the Project
 
-MedIntelligence is an AI-powered platform proposed to help healthcare facilities manage essential medicine supplies more effectively.
+MedIntelligence is a medicine supply intelligence prototype designed to help healthcare facilities identify potential medicine shortages, reduce expiry-related wastage and improve inventory management.
 
-Medicine shortages are not always caused by a lack of available stock. Sometimes, one healthcare facility faces a shortage while another nearby facility has unused inventory that could be better utilised.
+A medicine shortage at one facility does not always mean that medicine is unavailable everywhere. Another facility may have sufficient or surplus inventory.
 
-MedIntelligence aims to address this problem by analysing inventory levels, medicine consumption patterns and expiry information to identify potential shortages and recommend suitable actions before they happen.
-
-The project will demonstrate its working through simulated healthcare inventory and supply-chain data.
+MedIntelligence analyses simulated inventory information and generates recommendations to support better resource utilisation and informed decision-making.
 
 ## 2. Problem Statement
 
 Healthcare facilities face several challenges in managing essential medicines:
 
 - Unexpected shortages of essential medicines.
-- Limited visibility into inventory across different facilities.
+- Limited visibility into inventory across facilities.
 - Medicine wastage due to expiry.
 - Delays in procurement and replenishment.
 - Inefficient distribution of available stock.
 
-The main challenge is to identify these problems early and make better use of the resources that are already available.
+The challenge is to identify potential shortages early and make better use of available resources.
 
 ## 3. Proposed Solution
 
-MedIntelligence aims to bring medicine inventory information from multiple healthcare facilities into one platform.
+MedIntelligence brings simulated medicine inventory information from multiple healthcare facilities into one interactive dashboard.
 
-By analysing available stock, consumption trends, expiry dates and expected demand, the system will identify potential risks and generate recommendations.
+The platform uses inventory levels, daily consumption, expiry dates, incoming stock and replenishment lead times to identify potential risks and generate recommendations.
 
-Instead of waiting for medicines to run out, the platform focuses on early identification and informed decision-making.
+It focuses on early risk identification and decision support rather than automatic procurement or medicine transfers.
 
 ## 4. Key Features
 
-### 4.1 Predictive Stockout Intelligence
-
-Analyses current inventory and historical consumption patterns to estimate when essential medicines may run out.
+### 4.1 Stockout Intelligence
+Calculates estimated stock coverage using current inventory and daily consumption. Compares stock coverage with replenishment lead time to identify records requiring attention.
 
 ### 4.2 Medicine Expiry Intelligence
-
-Identifies medicines approaching their expiry dates and highlights opportunities to minimise avoidable wastage.
+Calculates remaining shelf life and identifies expired medicines and medicines approaching expiry. The demonstration uses a 180-day warning threshold.
 
 ### 4.3 Smart Resource Redistribution
-
-Identifies facilities with surplus inventory and facilities facing potential shortages. Recommends possible stock transfers while considering expiry dates and transportation constraints.
+Identifies potential surplus inventory and facilities with estimated shortages. Generates possible transfer recommendations while applying a safety buffer and checking donor stock expiry.
 
 ### 4.4 Intelligent Procurement Planning
+Calculates target inventory using daily consumption, replenishment lead time and a safety buffer. Estimates purchase quantities after accounting for current and incoming stock.
 
-Generates procurement recommendations based on available stock, expected demand, consumption trends and replenishment lead times.
-
-### 4.5 AI Decision Intelligence
-
-Provides understandable explanations of identified risks and suggests possible actions to help healthcare personnel make informed decisions.
+### 4.5 Decision Intelligence
+Combines the outputs of the four inventory modules into understandable insights. It also considers proposed transfers when displaying the remaining procurement requirement, subject to transfer approval.
 
 ## 5. Example Scenario
 
-Consider three healthcare facilities: A, B and C.
+Consider three healthcare facilities managing three essential medicines.
 
-They maintain different quantities of three essential medicines.
-
-### Sample Inventory Data
+### Sample Inventory
 
 | Medicine | Facility A | Facility B | Facility C |
 |---|---:|---:|---:|
@@ -72,59 +62,135 @@ They maintain different quantities of three essential medicines.
 | Medicine Y | 80 units | 10 units | 15 units |
 | Medicine Z | 20 units | 15 units | 120 units |
 
+The platform analyses inventory and consumption information.
 
-### AI-Based Analysis
+For example:
+- Facility A has 5 units of Medicine X and consumes 2 units daily, giving approximately 2.5 days of stock coverage.
+- Facility B has 100 units of Medicine X, indicating potential surplus.
+- The system identifies a possible transfer of 19 units of Medicine X from Facility B to Facility A.
+- Facility B's Medicine Y is flagged as approaching expiry.
 
-The system analyses their inventory and consumption patterns and identifies the following possibilities:
+These recommendations demonstrate how inventory visibility and early risk identification can support better resource utilisation.
 
-- Facility A may run out of Medicine X within four days.
-- Facility B has sufficient Medicine X stock.
-- Some of Facility B's inventory may expire before it is consumed.
+All values are simulated.
 
-Based on these findings, MedIntelligence can recommend a possible redistribution and generate a transfer proposal for authorised personnel.
+## 6. Technology Stack
 
-This example demonstrates how better inventory visibility and early predictions can support more efficient resource utilisation.
+- **Python** - Core programming and calculations.
+- **Streamlit** - Interactive web dashboard.
+- **Pandas** - Inventory data processing and analysis.
+- **CSV** - Simulated inventory dataset.
+- **Git and GitHub** - Version control and project repository.
+- **Google Antigravity** - AI-assisted development environment.
 
-## 6. Technology and Tools
+## 7. Project Structure
 
-The project is planned to use:
+```text
+MedIntelligence/
+|
+|-- app.py
+|-- data/
+|   |-- sample_inventory.csv
+|
+|-- modules/
+|   |-- __init__.py
+|   |-- stockout_prediction.py
+|   |-- expiry_intelligence.py
+|   |-- redistribution.py
+|   |-- procurement.py
+|   |-- decision_intelligence.py
+|
+|-- tests/
+|   |-- __init__.py
+|   |-- test_stockout.py
+|   |-- test_expiry.py
+|   |-- test_redistribution.py
+|   |-- test_procurement.py
+|
+|-- requirements.txt
+|-- README.md
+|-- .gitignore
+```
 
-- **Python** – Core programming and data processing.
-- **Google Antigravity** – AI-assisted development environment.
-- **Git and GitHub** – Version control and project management.
-- **AI-based analysis** – Predictive insights and decision support.
-- **Simulated datasets** – Demonstrating inventory and supply-chain scenarios.
+**Note:** This is a hackathon demonstration prototype. It is not a validated healthcare inventory management system.
 
-Additional libraries and frameworks will be selected during development based on project requirements.
 
-## 7. Project Objectives
+## 8. How to Run the Project
 
-- Identify potential medicine shortages before stock runs out.
-- Reduce avoidable medicine wastage due to expiry.
-- Improve visibility of inventory across healthcare facilities.
-- Recommend better utilisation of available resources.
-- Support informed procurement and redistribution decisions.
+### Prerequisites
+- Python installed.
+- Git installed.
+- Internet connection for installing dependencies.
 
-## 8. Scope and Limitations
+### Step 1: Clone the repository
 
-This hackathon prototype will use simulated inventory records, consumption patterns and supply-chain information.
+Run: git clone https://github.com/Srimathi-1414/MedIntelligence.git
 
-It is intended to demonstrate the proposed intelligence and decision-making workflow. It will not perform real-world medicine transfers, procurement or clinical decisions.
+Then: cd MedIntelligence
 
-All recommendations are intended for demonstration and would require verification by authorised healthcare personnel before any real-world implementation.
+### Step 2: Install dependencies
 
-## 9. Current Development Status
+Run: python -m pip install -r requirements.txt
 
-The project is currently in its initial development stage.
+### Step 3: Launch the dashboard
 
-The repository will be updated as the core features are developed, tested and integrated.
+Run: python -m streamlit run app.py
 
-## 10. Project Vision
+Open the local URL displayed in the terminal, usually http://localhost:8501.
 
-The goal of MedIntelligence is to make essential medicine availability more predictable through better information, timely insights and smarter resource utilisation.
+## 9. Testing
+
+The individual intelligence modules have been tested using simulated inventory data.
+
+Run the following commands from the project root:
+
+- python -m tests.test_stockout
+- python -m tests.test_expiry
+- python -m tests.test_redistribution
+- python -m tests.test_procurement
+
+All four individual module tests passed during development.
+
+## 10. Scope and Limitations
+
+- The prototype uses simulated inventory data, not live healthcare inventory records.
+- Stockout analysis uses current stock, daily consumption and replenishment lead time. It does not use a trained forecasting model or historical consumption dataset.
+- Expiry analysis uses a configurable warning threshold.
+- Redistribution recommendations are preliminary and do not implement actual route optimisation or verified transportation constraints.
+- Procurement and redistribution calculations are initially performed independently. Decision Insights estimates remaining procurement needs if proposed transfers are approved.
+- The platform does not execute real-world medicine transfers or purchases.
+- All recommendations require verification and approval by authorised healthcare personnel.
+
+## 11. Current Development Status
+
+The working prototype has been implemented with:
+
+- Five connected intelligence components.
+- An interactive Streamlit dashboard.
+- Simulated medicine inventory data.
+- Four individually tested intelligence modules.
+- Integrated decision-support recommendations.
+- GitHub version control and project documentation.
+
+## 12. Future Scope
+
+Potential improvements include:
+
+- Integration with real-time inventory systems.
+- Historical consumption data and machine-learning forecasting.
+- Transportation distance and delivery-time optimisation.
+- More advanced demand prediction.
+- User authentication and role-based access.
+- Notifications for potential shortages and expiry risks.
+
+## 13. Project Vision
+
+The vision of MedIntelligence is to make essential medicine availability more predictable through better information, timely insights and smarter resource utilisation.
 
 **Prevent shortages before they happen. Make every available resource count.**
 
 ---
 
-**Project Repository:** [MedIntelligence](https://github.com/Srimathi-1414/MedIntelligence)
+**Project Repository:** https://github.com/Srimathi-1414/MedIntelligence
+
+**Note:** This is a hackathon demonstration prototype. It is not a validated healthcare inventory management system.
